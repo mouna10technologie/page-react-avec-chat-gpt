@@ -1,0 +1,26 @@
+.le_h1 {
+  text-align: center;
+  text-shadow: 2px 3px 5px rgba(151, 179, 239, 0.7);
+  color: #34495e;
+  margin-bottom: 50px;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.div_image {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 100px;
+}
+
+.img_round {
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(46, 204, 113, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.img_round:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 16px rgba(46, 204, 113, 0.7);
+}
